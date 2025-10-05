@@ -1,0 +1,7 @@
+AI Planet Explore — NASA Exoplanet Challenge 2025 Submission
+
+This document presents the full report of the AI Planet Explore project.
+It includes dataset processing (Kepler, K2, TESS), model development, evaluation, system architecture, and user interface details.
+
+For complete source code and FastAPI implementation, visit:
+👉 GitHub Repository: https://github.com/YOUR_USERNAME/AI-Planet-Explore
